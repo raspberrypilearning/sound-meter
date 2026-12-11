@@ -2,7 +2,7 @@
 
 [micro:bit入門](https://projects.raspberrypi.org/en/raspberrypi/path-name)の手順を踏んでいる場合は、[睡眠トラッカー](https://projects.raspberrypi.org/en/projects/sleep-tracker)プロジェクトに進むことができます。
 
-このプロジェクトでは、micro:bitの加速度センサーを使って、夜間の体の動きの回数を追跡する睡眠トラッカーを作成します。 最高の体調を維持するためには、質の良い睡眠をとることが本当に大切です！
+このプロジェクトでは、micro:bitの加速度センサーを使って、夜間の体の動きの回数を追跡する睡眠トラッカーを作成します。最高の体調を維持するためには、質の良い睡眠をとることが本当に大切です！
 
 \--- print-only ---
 
