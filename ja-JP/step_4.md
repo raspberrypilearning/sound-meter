@@ -147,7 +147,7 @@ input.onButtonPressed(Button.A, function () {
 
 「変数」{:class='microbitvariables'} メニューから、「変数を 0 にする」{:class='microbitvariables'} ブロックを取得します。
 
-それを「もし～なら」{:class='microbitlogic'} ブロックの中に配置します。 選択された変数が 「レベル」{:class='microbitvariables'} であることを確認してください。
+それを「もし～なら」{:class='microbitlogic'} ブロックの中に配置します。選択された変数が 「レベル」{:class='microbitvariables'} であることを確認してください。
 
 「変数を 0 にする」{:class='microbitvariables'} ブロックの 「0」 を 「5\`に変更します。
 
@@ -275,7 +275,7 @@ input.onButtonPressed(Button.A, function () {
 
 \--- task ---
 
-複製された「ボタンAが押されたとき」{:class='microbitinput'}ブロックの「A」をクリックします。 ドロップダウンメニューが開きます。
+複製された「ボタンAが押されたとき」{:class='microbitinput'}ブロックの「A」をクリックします。ドロップダウンメニューが開きます。
 
 「A」を「B」に変更します。
 
@@ -370,6 +370,6 @@ let level = 3
 
 [[[download-to-microbit]]]
 
-よくできました！ これで、完全に動作する音量計 または 光度計が、完成しました！
+よくできました！これで、完全に動作する音量計 または 光度計が、完成しました！
 
 次へ進んで、これまでに学んだ内容をクイズで確かめてみましょう！
