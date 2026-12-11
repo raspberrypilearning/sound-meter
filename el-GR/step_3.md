@@ -103,7 +103,7 @@ let alarm = false
 The alarm should only sound **if:**
 
 - The sound level is **larger** than the maximum  
-  **AND**
+**AND**
 - The alarm variable is **not true**
 
 \--- task ---
